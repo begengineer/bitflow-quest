@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f6f5f0;
+    color: #181c24;
+    background-image: radial-gradient(#d8d4c8 1px, transparent 1px);
+    background-size: 20px 20px;
+    min-height: 100vh;
+  }
+}
+
+/* Tactile physical card & button utilities */
+.paper-card {
+  background-color: #ffffff;
+  border: 1.5px solid #d9d6cc;
+  box-shadow: 0 2px 0 #d9d6cc;
+}
+
+.ink-card {
+  background-color: #ffffff;
+  border: 2px solid #181c24;
+  box-shadow: 0 3px 0 #181c24;
+}
+
+.tactile-btn {
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+}
+
+.tactile-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 0 0 transparent !important;
+}
+
+.btn-primary {
+  background-color: #181c24;
+  color: #ffffff;
+  border: 2px solid #181c24;
+  box-shadow: 0 3px 0 #4b5563;
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: #272d3a;
+}
+
+.btn-cobalt {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 2px solid #1d4ed8;
+  box-shadow: 0 3px 0 #1e3a8a;
+}
+.btn-cobalt:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.btn-emerald {
+  background-color: #059669;
+  color: #ffffff;
+  border: 2px solid #047857;
+  box-shadow: 0 3px 0 #064e3b;
+}
+.btn-emerald:hover:not(:disabled) {
+  background-color: #047857;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #181c24;
+  border: 1.5px solid #cbd5e1;
+  box-shadow: 0 2px 0 #cbd5e1;
+}
+.btn-secondary:hover:not(:disabled) {
+  background-color: #f8fafc;
+  border-color: #94a3b8;
+}
+
+/* Clean subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eceae2;
+}
+::-webkit-scrollbar-thumb {
+  background: #c4bfb2;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9e9888;
+}
