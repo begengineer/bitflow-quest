@@ -5,23 +5,23 @@ import type { ModuleType, StageMeta } from '../../types/game';
 
 const MODULE_META: Record<ModuleType, { title: string; subtitle: string; tag: string }> = {
   'cpu-cycle': {
-    title: 'CPU命令実行サイクル工場',
-    subtitle: 'フェッチ・デコード・実行とアドレス/データバスの動きを体感',
+    title: 'CPUの命令実行サイクル',
+    subtitle: 'フェッチ・デコード・実行とアドレス/データバスの動作を確認',
     tag: 'CH.01',
   },
   logic: {
-    title: '論理回路＆2進数クラフト',
-    subtitle: '論理ゲートを配置して半加算器やド・モルガンの法則を検証',
+    title: '論理回路と2進数演算',
+    subtitle: '論理ゲートを組み合わせて半加算器やド・モルガンの法則を検証',
     tag: 'CH.02',
   },
   routing: {
-    title: 'パケット配送ルーティング',
-    subtitle: 'L2スイッチとL3ルータの転送、MAC書換とIP不変の原則を習得',
+    title: 'パケット転送とルーティング',
+    subtitle: 'L2スイッチとL3ルータの転送、MAC書き換えとIP不変の原則を確認',
     tag: 'CH.03',
   },
   subnet: {
-    title: 'サブネット区画整理パズル',
-    subtitle: 'CIDR表記・ネットワーク境界・2^h−2 のホスト計算を視覚で攻略',
+    title: 'サブネット分割とIPアドレス設計',
+    subtitle: 'CIDR表記・ネットワーク境界・2^h−2 のホスト数計算を視覚的に理解',
     tag: 'CH.04',
   },
 };

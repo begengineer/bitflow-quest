@@ -13,10 +13,10 @@ import type { ModuleType } from '../../types/game';
 import { MechanicalCounter } from './MechanicalCounter';
 
 const MODULE_LABELS: { key: ModuleType; label: string; color: string }[] = [
-  { key: 'cpu-cycle', label: 'CPU命令サイクル工場', color: '#2563EB' },
-  { key: 'logic', label: '論理回路＆2進数クラフト', color: '#059669' },
-  { key: 'routing', label: 'パケット配送ルーティング', color: '#4F46E5' },
-  { key: 'subnet', label: 'サブネット区画整理パズル', color: '#D97706' },
+  { key: 'cpu-cycle', label: 'CPUの命令実行サイクル', color: '#2563EB' },
+  { key: 'logic', label: '論理回路と2進数演算', color: '#059669' },
+  { key: 'routing', label: 'パケット転送とルーティング', color: '#4F46E5' },
+  { key: 'subnet', label: 'サブネット分割とIPアドレス設計', color: '#D97706' },
 ];
 
 export function UsageStatsModal() {
